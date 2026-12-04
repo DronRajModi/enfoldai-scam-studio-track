@@ -178,7 +178,7 @@ export function CampaignResults() {
       {tab === "carousel" && (
         <div className="glass-card rounded-2xl p-6">
           {bundle.carousel ? (
-            <CarouselPreview carousel={bundle.carousel} />
+            <CarouselPreview carousel={bundle.carousel} shareText={bundle.analysis.family_forward_message} />
           ) : (
             <button
               type="button"
@@ -194,7 +194,7 @@ export function CampaignResults() {
       {tab === "poster" && (
         <div className="glass-card rounded-2xl p-6">
           {bundle.poster ? (
-            <PosterPreview poster={bundle.poster} />
+            <PosterPreview poster={bundle.poster} shareText={bundle.analysis.family_forward_message} />
           ) : (
             <button
               type="button"
@@ -210,7 +210,7 @@ export function CampaignResults() {
       {tab === "reel" && (
         <div className="glass-card rounded-2xl p-6">
           {bundle.reel ? (
-            <ReelPreview reel={bundle.reel} />
+            <ReelPreview reel={bundle.reel} shareText={bundle.analysis.family_forward_message} />
           ) : (
             <button
               type="button"

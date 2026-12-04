@@ -2,12 +2,14 @@ import { Download, Printer, Smartphone } from "lucide-react";
 import { useState } from "react";
 import { assetUrl } from "../services/api";
 import type { PosterArtifact } from "../types/scam";
+import { WhatsAppShareButton } from "./WhatsAppShareButton";
 
 interface PosterPreviewProps {
   poster: PosterArtifact;
+  shareText?: string;
 }
 
-export function PosterPreview({ poster }: PosterPreviewProps) {
+export function PosterPreview({ poster, shareText = "" }: PosterPreviewProps) {
   const [variant, setVariant] = useState<"phone" | "a4" | "bw">("phone");
 
   if (poster.status !== "completed") {
@@ -38,6 +40,16 @@ export function PosterPreview({ poster }: PosterPreviewProps) {
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          {activeUrl && (
+            <WhatsAppShareButton
+              fileUrl={activeUrl}
+              fileName={`scam_studio_poster_${variant}.png`}
+              mimeType="image/png"
+              title="EnfoldAI Scam Awareness Poster"
+              shareText={shareText}
+              label="Share Poster on WhatsApp"
+            />
+          )}
           {poster.phone_url && (
             <a
               href={assetUrl(poster.phone_url)}

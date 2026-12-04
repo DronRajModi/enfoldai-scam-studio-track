@@ -1,5 +1,6 @@
 import { Download, FolderArchive, Globe, Loader2 } from "lucide-react";
 import { useEffect, useState } from "react";
+import { WhatsAppShareButton } from "../components/WhatsAppShareButton";
 import { assetUrl, fetchSamples } from "../services/api";
 import type { SampleManifest } from "../types/scam";
 
@@ -92,20 +93,32 @@ export function Gallery() {
 
                 {/* Carousel Strip */}
                 <div>
-                  <div className="mb-2 flex items-center justify-between">
+                  <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-300">
                       Carousel Slides ({slides.length})
                     </span>
-                    {zipUrl && (
-                      <a
-                        href={assetUrl(zipUrl)}
-                        download
-                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 hover:underline"
-                      >
-                        <FolderArchive className="h-3.5 w-3.5" />
-                        <span>Download ZIP</span>
-                      </a>
-                    )}
+                    <div className="flex flex-wrap items-center gap-2">
+                      {slides[0] && (
+                        <WhatsAppShareButton
+                          fileUrl={slides[0]}
+                          fileName={`${s.slug}_${lang}_slide_01.png`}
+                          mimeType="image/png"
+                          title={s.title}
+                          shareText={`⚠️ ${s.title} — Stay safe! Report cyber scams: 1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in) — EnfoldAI`}
+                          label="Share Slide 1 on WhatsApp"
+                        />
+                      )}
+                      {zipUrl && (
+                        <a
+                          href={assetUrl(zipUrl)}
+                          download
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 hover:underline"
+                        >
+                          <FolderArchive className="h-3.5 w-3.5" />
+                          <span>Download ZIP</span>
+                        </a>
+                      )}
+                    </div>
                   </div>
                   <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-7">
                     {slides.map((url, idx) => (
@@ -122,15 +135,25 @@ export function Gallery() {
                 {/* Poster & Reel Preview */}
                 <div className="grid gap-5 md:grid-cols-2">
                   <div className="rounded-2xl border border-slate-800 bg-[#070B14] p-4 space-y-3">
-                    <div className="flex items-center justify-between text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                       <span className="font-bold text-white">Printable &amp; Phone Poster</span>
-                      <a
-                        href={assetUrl(posterA4)}
-                        download
-                        className="inline-flex items-center gap-1 text-cyan-400 hover:underline"
-                      >
-                        <Download className="h-3.5 w-3.5" /> A4 PNG
-                      </a>
+                      <div className="flex items-center gap-2">
+                        <WhatsAppShareButton
+                          fileUrl={posterPhone}
+                          fileName={`${s.slug}_${lang}_poster.png`}
+                          mimeType="image/png"
+                          title={s.title}
+                          shareText={`⚠️ ${s.title} — Stay safe! Report cyber scams: 1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in) — EnfoldAI`}
+                          label="Share Poster"
+                        />
+                        <a
+                          href={assetUrl(posterA4)}
+                          download
+                          className="inline-flex items-center gap-1 text-cyan-400 hover:underline"
+                        >
+                          <Download className="h-3.5 w-3.5" /> A4 PNG
+                        </a>
+                      </div>
                     </div>
                     <img
                       src={assetUrl(posterPhone)}
@@ -140,16 +163,26 @@ export function Gallery() {
                   </div>
 
                   <div className="rounded-2xl border border-slate-800 bg-[#070B14] p-4 space-y-3">
-                    <div className="flex items-center justify-between text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                       <span className="font-bold text-white">9:16 Narrated Reel (MP4)</span>
                       {reelMp4 && (
-                        <a
-                          href={assetUrl(reelMp4)}
-                          download
-                          className="inline-flex items-center gap-1 text-cyan-400 hover:underline"
-                        >
-                          <Download className="h-3.5 w-3.5" /> MP4
-                        </a>
+                        <div className="flex items-center gap-2">
+                          <WhatsAppShareButton
+                            fileUrl={reelMp4}
+                            fileName={`${s.slug}_${lang}_reel.mp4`}
+                            mimeType="video/mp4"
+                            title={s.title}
+                            shareText={`⚠️ ${s.title} — Watch & share! Report cyber scams: 1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in) — EnfoldAI`}
+                            label="Share Reel"
+                          />
+                          <a
+                            href={assetUrl(reelMp4)}
+                            download
+                            className="inline-flex items-center gap-1 text-cyan-400 hover:underline"
+                          >
+                            <Download className="h-3.5 w-3.5" /> MP4
+                          </a>
+                        </div>
                       )}
                     </div>
                     {reelMp4 ? (

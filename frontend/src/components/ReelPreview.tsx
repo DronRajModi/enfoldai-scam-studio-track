@@ -1,12 +1,14 @@
 import { AlertTriangle, Download, FileText, Volume2 } from "lucide-react";
 import { assetUrl } from "../services/api";
 import type { ReelArtifact } from "../types/scam";
+import { WhatsAppShareButton } from "./WhatsAppShareButton";
 
 interface ReelPreviewProps {
   reel: ReelArtifact;
+  shareText?: string;
 }
 
-export function ReelPreview({ reel }: ReelPreviewProps) {
+export function ReelPreview({ reel, shareText = "" }: ReelPreviewProps) {
   if (reel.status !== "completed" || !reel.video_url) {
     return (
       <div className="space-y-4 rounded-2xl border border-amber-500/30 bg-amber-500/10 p-6">
@@ -39,6 +41,14 @@ export function ReelPreview({ reel }: ReelPreviewProps) {
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          <WhatsAppShareButton
+            fileUrl={reel.video_url}
+            fileName="scam_studio_awareness_reel.mp4"
+            mimeType="video/mp4"
+            title="EnfoldAI Scam Awareness Reel"
+            shareText={shareText}
+            label="Share Reel on WhatsApp"
+          />
           {reel.captions_srt_url && (
             <a
               href={assetUrl(reel.captions_srt_url)}

@@ -2,12 +2,14 @@ import { ChevronLeft, ChevronRight, Download, FolderArchive } from "lucide-react
 import { useState } from "react";
 import { assetUrl } from "../services/api";
 import type { CarouselArtifact } from "../types/scam";
+import { WhatsAppShareButton } from "./WhatsAppShareButton";
 
 interface CarouselPreviewProps {
   carousel: CarouselArtifact;
+  shareText?: string;
 }
 
-export function CarouselPreview({ carousel }: CarouselPreviewProps) {
+export function CarouselPreview({ carousel, shareText = "" }: CarouselPreviewProps) {
   const [active, setActive] = useState(0);
 
   if (carousel.status !== "completed" || carousel.slides.length === 0) {
@@ -31,7 +33,15 @@ export function CarouselPreview({ carousel }: CarouselPreviewProps) {
             One idea per slide, ≤ 12 words per slide, EnfoldAI branded, official help on last slide.
           </p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <WhatsAppShareButton
+            fileUrl={current.image_url}
+            fileName={`scam_studio_slide_${current.slide_number}.png`}
+            mimeType="image/png"
+            title={`Slide ${current.slide_number}: ${current.headline}`}
+            shareText={shareText}
+            label={`Share Slide ${current.slide_number} on WhatsApp`}
+          />
           <a
             href={assetUrl(current.image_url)}
             download={`slide_${current.slide_number}.png`}

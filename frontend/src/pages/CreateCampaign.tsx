@@ -232,7 +232,7 @@ export function CreateCampaign() {
           {activeTab === "carousel" && (
             <div className="glass-card rounded-2xl p-5 sm:p-6">
               {carousel ? (
-                <CarouselPreview carousel={carousel} />
+                <CarouselPreview carousel={carousel} shareText={analysis.family_forward_message} />
               ) : (
                 <div className="text-center py-8 space-y-3">
                   <p className="text-sm text-slate-300">Carousel has not been generated yet.</p>
@@ -252,7 +252,7 @@ export function CreateCampaign() {
           {activeTab === "poster" && (
             <div className="glass-card rounded-2xl p-5 sm:p-6">
               {poster ? (
-                <PosterPreview poster={poster} />
+                <PosterPreview poster={poster} shareText={analysis.family_forward_message} />
               ) : (
                 <div className="text-center py-8 space-y-3">
                   <p className="text-sm text-slate-300">Poster has not been generated yet.</p>
@@ -272,7 +272,7 @@ export function CreateCampaign() {
           {activeTab === "reel" && (
             <div className="glass-card rounded-2xl p-5 sm:p-6">
               {reel ? (
-                <ReelPreview reel={reel} />
+                <ReelPreview reel={reel} shareText={analysis.family_forward_message} />
               ) : (
                 <div className="text-center py-8 space-y-3">
                   <p className="text-sm text-slate-300">Reel has not been generated yet.</p>
