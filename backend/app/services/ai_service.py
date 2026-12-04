@@ -84,22 +84,33 @@ def analyze_with_gemini(
             img = Image.open(sanitized_image_path)
             contents.append(img)
 
-        response = client.models.generate_content(
-            model=GEMINI_MODEL,
-            contents=contents,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_PROMPT,
-                response_mime_type="application/json",
-                temperature=0.3,
-            ),
-        )
-        raw = (response.text or "").strip()
-        if not raw:
-            return None, "Gemini returned empty response"
-        # Strip markdown fences if any
-        raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.DOTALL)
-        parsed = json.loads(raw)
-        return parsed, None
+        candidate_models = []
+        for m in (GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-3.5-flash"):
+            if m and m not in candidate_models:
+                candidate_models.append(m)
+
+        last_err: Exception | None = None
+        for model_name in candidate_models:
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=contents,
+                    config=types.GenerateContentConfig(
+                        system_instruction=SYSTEM_PROMPT,
+                        response_mime_type="application/json",
+                        temperature=0.3,
+                    ),
+                )
+                raw = (response.text or "").strip()
+                if not raw:
+                    continue
+                raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.DOTALL)
+                parsed = json.loads(raw)
+                return parsed, None
+            except Exception as inner_exc:
+                last_err = inner_exc
+                continue
+        return None, f"Gemini API unavailable ({type(last_err).__name__}: {last_err})"
     except Exception as exc:
         return None, f"Gemini API unavailable ({type(exc).__name__}: {exc})"
 
@@ -133,15 +144,15 @@ def fallback_analyze(
     if any(k in lower for k in ["electricity", "power", "bill", "disconnection", "disconnected", "meter", "bijli"]):
         category = "Electricity bill scams"
         profile = "electricity"
+    elif any(k in lower for k in ["digital arrest", "cbi", "ncb", "trai", "customs", "parcel", "fedex", "police", "warrant", "money laundering", "skype", "video call"]):
+        category = "Digital arrest scams"
+        profile = "digital_arrest"
     elif any(k in lower for k in ["job", "work from home", "wfh", "part-time", "registration fee", "security deposit", "joining fee", "salary", "hr ", "hiring", "telegram"]):
         category = "Fake job offers"
         profile = "job"
     elif any(k in lower for k in ["kyc", "pan", "aadhaar", "blocked", "suspend", "otp", "sbi", "hdfc", "icici", "bank account", "netbanking", "debit card"]):
         category = "Fake KYC update" if "kyc" in lower else "OTP fraud"
         profile = "kyc"
-    elif any(k in lower for k in ["digital arrest", "cbi", "ncb", "trai", "customs", "parcel", "fedex", "police", "warrant", "money laundering", "skype", "video call"]):
-        category = "Digital arrest scams"
-        profile = "digital_arrest"
     elif any(k in lower for k in ["upi", "qr", "receive money", "cashback", "collect request", "pin", "gpay", "phonepe", "paytm"]):
         category = "UPI fraud"
         profile = "upi"

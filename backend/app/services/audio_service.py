@@ -28,17 +28,27 @@ def transcribe_audio_file(audio_path: Path) -> tuple[str, str | None]:
                 "(English, Hindi, or Indian languages). Return only the plain transcript text "
                 "without commentary."
             )
-            response = client.models.generate_content(
-                model=GEMINI_MODEL,
-                contents=[uploaded, prompt],
-            )
-            text = (response.text or "").strip()
-            if text:
-                return text, None
+            candidate_models = []
+            for m in (GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-3.5-flash"):
+                if m and m not in candidate_models:
+                    candidate_models.append(m)
+
+            last_exc: Exception | None = None
+            for model_name in candidate_models:
+                try:
+                    response = client.models.generate_content(
+                        model=model_name,
+                        contents=[uploaded, prompt],
+                    )
+                    text = (response.text or "").strip()
+                    if text:
+                        return text, None
+                except Exception as inner_exc:
+                    last_exc = inner_exc
+                    continue
+            gemini_err = str(last_exc or "Empty Gemini transcript")
         except Exception as exc:
             gemini_err = str(exc)
-        else:
-            gemini_err = "Empty Gemini transcript"
     else:
         gemini_err = "GEMINI_API_KEY not configured"
 

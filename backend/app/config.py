@@ -13,7 +13,7 @@ load_dotenv(BASE_DIR / ".env")
 load_dotenv(REPO_ROOT / ".env")
 
 GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
 
 CORS_ORIGINS: list[str] = [
     origin.strip()
