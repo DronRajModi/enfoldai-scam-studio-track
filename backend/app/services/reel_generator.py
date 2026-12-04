@@ -79,7 +79,7 @@ def _build_reel_scene_html(
   body {{
     width: 1080px;
     height: 1920px;
-    font-family: "Nirmala UI", "Segoe UI", system-ui, sans-serif;
+    font-family: "Nirmala UI", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans", "Segoe UI", system-ui, sans-serif;
     background: radial-gradient(circle at 50% 18%, rgba(124,58,237,0.32), transparent 48%),
                 radial-gradient(circle at 50% 82%, rgba(6,182,212,0.24), transparent 52%),
                 linear-gradient(170deg, #060913 0%, #0C1327 55%, #060A15 100%);

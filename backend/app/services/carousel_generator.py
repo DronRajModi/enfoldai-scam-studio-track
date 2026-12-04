@@ -98,7 +98,7 @@ def _build_slide_html(
   body {{
     width: 1080px;
     height: 1350px;
-    font-family: "Nirmala UI", "Segoe UI", system-ui, sans-serif;
+    font-family: "Nirmala UI", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans", "Segoe UI", system-ui, sans-serif;
     background: radial-gradient(circle at 18% 15%, rgba(124,58,237,0.28), transparent 45%),
                 radial-gradient(circle at 85% 82%, rgba(6,182,212,0.22), transparent 48%),
                 linear-gradient(155deg, #060913 0%, #0B1224 52%, #070C18 100%);

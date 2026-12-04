@@ -47,7 +47,7 @@ def _build_poster_html(
   body {{
     width: {width}px;
     height: {height}px;
-    font-family: "Nirmala UI", "Segoe UI", system-ui, sans-serif;
+    font-family: "Nirmala UI", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans", "Segoe UI", system-ui, sans-serif;
     background: #F8FAFC;
     color: #0F172A;
     padding: {pad};
