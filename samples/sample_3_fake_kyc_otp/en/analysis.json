@@ -1,0 +1,201 @@
+{
+  "campaign_id": "sample_sample_3_fake_kyc_otp_en",
+  "scam_name": "Fake Bank KYC Update & OTP Scam",
+  "scam_category": "Fake KYC update",
+  "classification": "Confirmed suspicious pattern",
+  "confidence": 91,
+  "urgency_level": "High",
+  "summary": "Scammers send fake bank alerts warning that your account or card will be blocked unless you update KYC immediately. Their link or caller steals your OTP, PIN, or netbanking login.",
+  "hook": "Bank account blocked today? Never tap KYC links or share OTP!",
+  "psychological_tactic": "Creating panic about an account freeze to steal OTPs and banking credentials.",
+  "emotion_exploited": "Fear & Panic",
+  "warning_signs": [
+    {
+      "sign": "Account freeze threat",
+      "evidence": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pend",
+      "explanation": "Banks do not freeze accounts instantly via an unverified SMS deadline."
+    },
+    {
+      "sign": "Asks to click link or share OTP",
+      "evidence": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pend",
+      "explanation": "No bank ever asks for OTP, PIN, CVV, or KYC via a random SMS link."
+    },
+    {
+      "sign": "Fake bank identity",
+      "evidence": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pend",
+      "explanation": "The domain or caller pretends to be your bank without official verification."
+    }
+  ],
+  "target_audience": [
+    "Digital payment users"
+  ],
+  "potential_risks": [
+    "Instant unauthorized transfers from your bank account",
+    "Compromised debit card or UPI access"
+  ],
+  "safe_actions": [
+    "Never click KYC links in SMS or WhatsApp",
+    "Never share OTP, PIN, or CVV with anyone",
+    "Visit your bank branch or official banking app"
+  ],
+  "official_guidance": [
+    {
+      "source": "1930",
+      "label": "National Cybercrime Helpline",
+      "url_or_number": "1930",
+      "instruction": "Call 1930 immediately if money was sent or financial fraud is suspected."
+    },
+    {
+      "source": "cybercrime.gov.in",
+      "label": "National Cyber Crime Reporting Portal",
+      "url_or_number": "https://cybercrime.gov.in/",
+      "instruction": "File a formal cybercrime report online at cybercrime.gov.in."
+    },
+    {
+      "source": "Chakshu (Sanchar Saathi)",
+      "label": "Chakshu (Sanchar Saathi)",
+      "url_or_number": "https://sancharsaathi.gov.in/",
+      "instruction": "Report suspected fraud calls, SMS, or WhatsApp messages on Chakshu (sancharsaathi.gov.in)."
+    }
+  ],
+  "family_forward_message": "⚠️ Bank Safety Alert: Ignore SMS saying 'Update KYC today or your bank account will be blocked.' Banks NEVER send KYC links or ask for OTP on calls. Always use your official bank app. If cheated, call 1930 immediately or report on cybercrime.gov.in and Chakshu (sancharsaathi.gov.in). — EnfoldAI",
+  "language": "en",
+  "audience": "Digital payment users",
+  "input_type": "text",
+  "sanitized_text": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pending PAN KYC. Update KYC immediately at hxxps://sbi-kyc-portal-verify[.]in/update or share the 6-digit OTP with support [PHONE REDACTED] ([UPI ID REDACTED]-hxxp://verify-help[.]com).",
+  "sanitized_image_url": null,
+  "extracted_transcript": null,
+  "analysis_mode": "fallback_rule_engine",
+  "safety_notes": [
+    "Redacted 4 PII item(s) before generation.",
+    "Disabled 2 suspicious link(s).",
+    "Official help locked to 1930, cybercrime.gov.in, and Chakshu (sancharsaathi.gov.in).",
+    "AI note: GEMINI_API_KEY not set — used built-in evidence rule engine."
+  ],
+  "trust_shield": {
+    "pii_redacted_count": 4,
+    "pii_breakdown": {
+      "upi_ids": 1,
+      "aadhaar": 1,
+      "phones": 1,
+      "names": 1
+    },
+    "faces_blurred": 0,
+    "qr_codes_blurred": 0,
+    "ocr_pii_boxes_blurred": 0,
+    "links_disabled_count": 2,
+    "disabled_links": [
+      "hxxps://sbi-kyc-portal-verify[.]in/update",
+      "hxxp://verify-help[.]com"
+    ],
+    "official_guidance_verified": true,
+    "language_validation_status": "Valid UTF-8 English text",
+    "image_safety_status": "not_applicable",
+    "safety_warnings": []
+  },
+  "carousel_slides": [
+    {
+      "slide_number": 1,
+      "role": "Hook",
+      "headline": "Account Blocked Today?",
+      "body": "Stop! Fake KYC links steal your money",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 2,
+      "role": "What",
+      "headline": "The KYC Trap",
+      "body": "Fake bank texts steal OTP and PIN",
+      "visual_cue": "bolt"
+    },
+    {
+      "slide_number": 3,
+      "role": "Why",
+      "headline": "Why People Fall",
+      "body": "Fear of losing bank access causes panic",
+      "visual_cue": "shield"
+    },
+    {
+      "slide_number": 4,
+      "role": "Sign 1",
+      "headline": "SMS KYC Link",
+      "body": "Banks never update KYC via random links",
+      "visual_cue": "lock"
+    },
+    {
+      "slide_number": 5,
+      "role": "Sign 2",
+      "headline": "Asking For OTP",
+      "body": "No bank staff ever asks your OTP",
+      "visual_cue": "phone"
+    },
+    {
+      "slide_number": 6,
+      "role": "Action",
+      "headline": "Use Official Bank App",
+      "body": "Visit your branch or official app directly",
+      "visual_cue": "check"
+    },
+    {
+      "slide_number": 7,
+      "role": "Official Help",
+      "headline": "Call 1930 Immediately",
+      "body": "Report at cybercrime.gov.in & Chakshu",
+      "visual_cue": "helpline"
+    }
+  ],
+  "poster_content": {
+    "headline": "FAKE KYC LINK? PROTECT YOUR OTP!",
+    "subheadline": "Banks NEVER send SMS links to block your account",
+    "warning_signs": [
+      "Threatens account freeze within 24 hours",
+      "Asks you to tap an unverified KYC link",
+      "Requests OTP, PIN, CVV, or netbanking login"
+    ],
+    "action_text": "Check KYC ONLY in your official bank app or branch",
+    "official_help_line": "1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in)"
+  },
+  "reel_scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 2.5,
+      "title": "Hook",
+      "caption": "Account blocked? Never tap KYC links!",
+      "narration": "Stop! Got a text saying your bank account will be blocked today without KYC? It's a trap!",
+      "visual_cue": "alert"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5.0,
+      "title": "What",
+      "caption": "Fake links built to steal OTPs",
+      "narration": "Scammers send lookalike bank links that steal your login, PIN, and OTP in seconds.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5.5,
+      "title": "Signs",
+      "caption": "Banks never ask OTP or link KYC",
+      "narration": "Urgent freeze threats and suspicious website links are classic red flags.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 5.0,
+      "title": "Action",
+      "caption": "Open your real banking app instead",
+      "narration": "Never tap links in messages — always open your bank's official app or visit the branch.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 5.0,
+      "title": "Help",
+      "caption": "Call 1930 | cybercrime.gov.in",
+      "narration": "Shared an OTP or lost money? Call 1930 immediately and report on cybercrime.gov.in or Chakshu.",
+      "visual_cue": "helpline"
+    }
+  ],
+  "created_at": "2026-12-04T06:55:53.552536+00:00"
+}

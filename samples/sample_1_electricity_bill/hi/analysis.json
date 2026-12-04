@@ -1,0 +1,198 @@
+{
+  "campaign_id": "sample_sample_1_electricity_bill_hi",
+  "scam_name": "फर्जी बिजली बिल और कनेक्शन काटने की धमकी",
+  "scam_category": "Electricity bill scams",
+  "classification": "Confirmed suspicious pattern",
+  "confidence": 91,
+  "urgency_level": "High",
+  "summary": "ठग बिजली विभाग के नाम पर फर्जी SMS भेजकर तुरंत लाइन कटने का डर दिखाते हैं। वे दिए गए अनजान नंबर पर कॉल या नकली लिंक से पैसे ठगते हैं।",
+  "hook": "रात 9:30 बजे बिजली कटने का SMS? सावधान, यह ठगी है!",
+  "psychological_tactic": "तुरंत बिजली कटने का डर दिखाकर बिना सोचे पैसे या ऐप डाउनलोड करवाना",
+  "emotion_exploited": "डर और जल्दबाज़ी",
+  "warning_signs": [
+    {
+      "sign": "तुरंत कनेक्शन कटने की धमकी",
+      "evidence": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was no",
+      "explanation": "असली बिजली बोर्ड कभी एक SMS पर तुरंत रात में बिजली नहीं काटता।"
+    },
+    {
+      "sign": "निजी मोबाइल नंबर या अनजान लिंक",
+      "evidence": "Immediately call our electricity officer Mr",
+      "explanation": "सरकारी बिजली कंपनी व्यक्तिगत नंबर पर कॉल करने या फर्जी लिंक खोलने को नहीं कहती।"
+    },
+    {
+      "sign": "अधूरा या फर्जी बिल विवरण",
+      "evidence": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was no",
+      "explanation": "इसमें आपका सही कंज्यूमर नंबर या आधिकारिक वेबसाइट नहीं होती।"
+    }
+  ],
+  "target_audience": [
+    "Senior citizens"
+  ],
+  "potential_risks": [
+    "बैंक खाते से पैसे कटना",
+    "स्क्रीन-शेयरिंग ऐप से पूरा फोन हैक होना"
+  ],
+  "safe_actions": [
+    "दिए गए नंबर पर कॉल न करें",
+    "अपना बिजली ऐप या आधिकारिक वेबसाइट खोलकर बिल जांचें",
+    "परिवार के बड़ों को तुरंत बताएं"
+  ],
+  "official_guidance": [
+    {
+      "source": "1930",
+      "label": "राष्ट्रीय साइबर क्राइम हेल्पलाइन",
+      "url_or_number": "1930",
+      "instruction": "पैसे कटने या वित्तीय धोखाधड़ी के शक पर तुरंत 1930 पर कॉल करें।"
+    },
+    {
+      "source": "cybercrime.gov.in",
+      "label": "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल",
+      "url_or_number": "https://cybercrime.gov.in/",
+      "instruction": "cybercrime.gov.in पर ऑनलाइन साइबर शिकायत दर्ज करें।"
+    },
+    {
+      "source": "Chakshu (Sanchar Saathi)",
+      "label": "चक्षु (संचार साथी)",
+      "url_or_number": "https://sancharsaathi.gov.in/",
+      "instruction": "संदिग्ध फ्रॉड कॉल, SMS या व्हाट्सएप मैसेज की रिपोर्ट चक्षु (sancharsaathi.gov.in) पर करें।"
+    }
+  ],
+  "family_forward_message": "⚠️ परिवार अलर्ट: 'आज रात बिजली कट जाएगी' वाले SMS से सावधान! यह फ्रॉड है। किसी अनजान नंबर पर कॉल या लिंक पर क्लिक न करें। हमेशा आधिकारिक बिजली ऐप से बिल जांचें। ठगी होने पर तुरंत 1930 पर कॉल करें या cybercrime.gov.in और चक्षु (sancharsaathi.gov.in) पर रिपोर्ट करें। — EnfoldAI",
+  "language": "hi",
+  "audience": "Senior citizens",
+  "input_type": "text",
+  "sanitized_text": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was not updated. Immediately call our electricity officer Mr. [NAME REDACTED] on [PHONE REDACTED] or pay Rs. 12 via hxxp://bijli-quick-update[.]in/pay to avoid disconnection.",
+  "sanitized_image_url": null,
+  "extracted_transcript": null,
+  "analysis_mode": "fallback_rule_engine",
+  "safety_notes": [
+    "Redacted 2 PII item(s) before generation.",
+    "Disabled 1 suspicious link(s).",
+    "Official help locked to 1930, cybercrime.gov.in, and Chakshu (sancharsaathi.gov.in).",
+    "AI note: GEMINI_API_KEY not set — used built-in evidence rule engine."
+  ],
+  "trust_shield": {
+    "pii_redacted_count": 2,
+    "pii_breakdown": {
+      "phones": 1,
+      "names": 1
+    },
+    "faces_blurred": 0,
+    "qr_codes_blurred": 0,
+    "ocr_pii_boxes_blurred": 0,
+    "links_disabled_count": 1,
+    "disabled_links": [
+      "hxxp://bijli-quick-update[.]in/pay"
+    ],
+    "official_guidance_verified": true,
+    "language_validation_status": "Valid Devanagari Unicode (419 chars)",
+    "image_safety_status": "not_applicable",
+    "safety_warnings": []
+  },
+  "carousel_slides": [
+    {
+      "slide_number": 1,
+      "role": "Hook",
+      "headline": "आज रात बिजली कटेगी?",
+      "body": "रुकें! यह एक फर्जी ठगी SMS है",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 2,
+      "role": "What",
+      "headline": "ठगी का तरीका",
+      "body": "बिजली बोर्ड बनकर डर का मैसेज भेजते हैं",
+      "visual_cue": "bolt"
+    },
+    {
+      "slide_number": 3,
+      "role": "Why",
+      "headline": "लोग क्यों फंसते हैं",
+      "body": "अंधेरे और परेशानी के डर से घबरा जाते",
+      "visual_cue": "shield"
+    },
+    {
+      "slide_number": 4,
+      "role": "Sign 1",
+      "headline": "पहला संकेत: जल्दबाज़ी",
+      "body": "तुरंत बिल भरने का झूठा दबाव बनाते हैं",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 5,
+      "role": "Sign 2",
+      "headline": "दूसरा संकेत: निजी नंबर",
+      "body": "कॉल के लिए अनजान मोबाइल नंबर देते हैं",
+      "visual_cue": "phone"
+    },
+    {
+      "slide_number": 6,
+      "role": "Action",
+      "headline": "सही कदम उठाएं",
+      "body": "सिर्फ आधिकारिक बिजली ऐप से बिल जांचें",
+      "visual_cue": "check"
+    },
+    {
+      "slide_number": 7,
+      "role": "Official Help",
+      "headline": "मदद: 1930 डायल करें",
+      "body": "cybercrime.gov.in और चक्षु पर शिकायत करें",
+      "visual_cue": "helpline"
+    }
+  ],
+  "poster_content": {
+    "headline": "बिजली कटने का SMS? यह ठगी है!",
+    "subheadline": "अनजान नंबर पर कॉल या पेमेंट बिल्कुल न करें",
+    "warning_signs": [
+      "रात में कनेक्शन काटने की धमकी",
+      "कॉल के लिए निजी मोबाइल नंबर",
+      "फर्जी लिंक या ऐप डाउनलोड की मांग"
+    ],
+    "action_text": "सिर्फ आधिकारिक बिजली ऐप से बिल जांचें",
+    "official_help_line": "1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in)"
+  },
+  "reel_scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 2.5,
+      "title": "Hook",
+      "caption": "आज रात बिजली कटने का SMS? रुकिए!",
+      "narration": "रुकिए! क्या आपको भी आज रात बिजली कटने का मैसेज आया है? यह फ्रॉड है!",
+      "visual_cue": "alert"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5.0,
+      "title": "What",
+      "caption": "ठग बिजली विभाग के नाम से डराते हैं",
+      "narration": "ठग बिजली कंपनी बनकर झूठा डर दिखाते हैं ताकि आप बिना सोचे कॉल करें।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5.5,
+      "title": "Signs",
+      "caption": "निजी नंबर और तुरंत धमकी = पक्का फ्रॉड",
+      "narration": "असली बिजली बोर्ड कभी निजी मोबाइल नंबर पर कॉल या अनजान लिंक से बिल नहीं मांगता।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 5.0,
+      "title": "Action",
+      "caption": "सिर्फ आधिकारिक ऐप से जांचें",
+      "narration": "मैसेज को ब्लॉक करें और हमेशा कंपनी के आधिकारिक ऐप पर अपना बिल चेक करें।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 5.0,
+      "title": "Help",
+      "caption": "कॉल 1930 | cybercrime.gov.in",
+      "narration": "ठगी की कोशिश की रिपोर्ट चक्षु या cybercrime.gov.in पर करें और पैसे कटें तो 1930 मिलाएं।",
+      "visual_cue": "helpline"
+    }
+  ],
+  "created_at": "2026-12-04T06:52:37.969104+00:00"
+}

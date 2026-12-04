@@ -1,0 +1,199 @@
+{
+  "campaign_id": "sample_sample_2_fake_job_offer_hi",
+  "scam_name": "फर्जी वर्क-फ्रॉम-होम नौकरी और फीस ठगी",
+  "scam_category": "Fake job offers",
+  "classification": "Confirmed suspicious pattern",
+  "confidence": 91,
+  "urgency_level": "High",
+  "summary": "ठग WhatsApp या Telegram पर आसान पार्ट-टाइम नौकरी और मोटी कमाई का लालच देते हैं। जॉइनिंग या रजिस्ट्रेशन फीस के नाम पर छोटे-बड़े पेमेंट लेकर गायब हो जाते हैं।",
+  "hook": "घर बैठे रोज़ ₹5,000? नौकरी के नाम पर पैसे न दें!",
+  "psychological_tactic": "बिना इंटरव्यू मोटी सैलरी का लालच और रजिस्ट्रेशन फीस की मांग",
+  "emotion_exploited": "लालच और उम्मीद",
+  "warning_signs": [
+    {
+      "sign": "नौकरी से पहले पैसे मांगना",
+      "evidence": "Pay refundable registration fee Rs",
+      "explanation": "कोई भी असली कंपनी रजिस्ट्रेशन, ट्रेनिंग या किट के नाम पर पैसे नहीं लेती।"
+    },
+    {
+      "sign": "जल्दी सीट भरने का दबाव",
+      "evidence": "Seats closing in 30 minutes",
+      "explanation": "ठग तुरंत फीस भरने का दबाव डालते हैं ताकि आप जांच न कर सकें।"
+    },
+    {
+      "sign": "बड़ी कंपनी का नकली नाम",
+      "evidence": "Part-Time Work From Home Job with Amazon Logistics Partners",
+      "explanation": "वे बिना आधिकारिक कंपनी ईमेल के WhatsApp या Telegram से बात करते हैं।"
+    }
+  ],
+  "target_audience": [
+    "Job seekers"
+  ],
+  "potential_risks": [
+    "रजिस्ट्रेशन और टास्क के नाम पर लाखों का नुकसान",
+    "बैंक और ID दस्तावेज़ों का गलत इस्तेमाल"
+  ],
+  "safe_actions": [
+    "नौकरी के लिए कभी एक रुपया भी न दें",
+    "कंपनी के आधिकारिक करियर पेज पर जांचें",
+    "ऐसे नंबर को तुरंत रिपोर्ट करें"
+  ],
+  "official_guidance": [
+    {
+      "source": "1930",
+      "label": "राष्ट्रीय साइबर क्राइम हेल्पलाइन",
+      "url_or_number": "1930",
+      "instruction": "पैसे कटने या वित्तीय धोखाधड़ी के शक पर तुरंत 1930 पर कॉल करें।"
+    },
+    {
+      "source": "cybercrime.gov.in",
+      "label": "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल",
+      "url_or_number": "https://cybercrime.gov.in/",
+      "instruction": "cybercrime.gov.in पर ऑनलाइन साइबर शिकायत दर्ज करें।"
+    },
+    {
+      "source": "Chakshu (Sanchar Saathi)",
+      "label": "चक्षु (संचार साथी)",
+      "url_or_number": "https://sancharsaathi.gov.in/",
+      "instruction": "संदिग्ध फ्रॉड कॉल, SMS या व्हाट्सएप मैसेज की रिपोर्ट चक्षु (sancharsaathi.gov.in) पर करें।"
+    }
+  ],
+  "family_forward_message": "⚠️ जॉब अलर्ट: घर बैठे आसान काम और रोज़ हज़ारों कमाने वाले मैसेज से सावधान! असली नौकरी कभी रजिस्ट्रेशन या डिपॉजिट फीस नहीं मांगती। किसी को पैसे न भेजें। ठगी होने पर तुरंत 1930 पर कॉल करें या cybercrime.gov.in और चक्षु (sancharsaathi.gov.in) पर रिपोर्ट करें। — EnfoldAI",
+  "language": "hi",
+  "audience": "Job seekers",
+  "input_type": "text",
+  "sanitized_text": "CONGRATULATIONS! Part-Time Work From Home Job with Amazon Logistics Partners. Earn Rs. 5,000 to Rs. 8,000 daily by rating products from your phone. No interview needed! Seats closing in 30 minutes. Pay refundable registration fee Rs. 999 to UPI [UPI ID REDACTED] and message HR [NAME REDACTED] at [PHONE REDACTED] or visit hxxp://wfh-amazon-career-desk[.]xyz/apply.",
+  "sanitized_image_url": null,
+  "extracted_transcript": null,
+  "analysis_mode": "fallback_rule_engine",
+  "safety_notes": [
+    "Redacted 3 PII item(s) before generation.",
+    "Disabled 1 suspicious link(s).",
+    "Official help locked to 1930, cybercrime.gov.in, and Chakshu (sancharsaathi.gov.in).",
+    "AI note: GEMINI_API_KEY not set — used built-in evidence rule engine."
+  ],
+  "trust_shield": {
+    "pii_redacted_count": 3,
+    "pii_breakdown": {
+      "upi_ids": 1,
+      "phones": 1,
+      "names": 1
+    },
+    "faces_blurred": 0,
+    "qr_codes_blurred": 0,
+    "ocr_pii_boxes_blurred": 0,
+    "links_disabled_count": 1,
+    "disabled_links": [
+      "hxxp://wfh-amazon-career-desk[.]xyz/apply"
+    ],
+    "official_guidance_verified": true,
+    "language_validation_status": "Valid Devanagari Unicode (433 chars)",
+    "image_safety_status": "not_applicable",
+    "safety_warnings": []
+  },
+  "carousel_slides": [
+    {
+      "slide_number": 1,
+      "role": "Hook",
+      "headline": "घर बैठे मोटी कमाई?",
+      "body": "फीस मांगने वाली नौकरी फर्जी है!",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 2,
+      "role": "What",
+      "headline": "कैसे होती है ठगी",
+      "body": "आसान काम का लालच देकर पैसे मांगते हैं",
+      "visual_cue": "bolt"
+    },
+    {
+      "slide_number": 3,
+      "role": "Why",
+      "headline": "लोग क्यों फंसते हैं",
+      "body": "जल्दी और आसान कमाई का भरोसा कर लेते",
+      "visual_cue": "shield"
+    },
+    {
+      "slide_number": 4,
+      "role": "Sign 1",
+      "headline": "रजिस्ट्रेशन फीस की मांग",
+      "body": "असली कंपनी नौकरी देने के पैसे नहीं लेती",
+      "visual_cue": "lock"
+    },
+    {
+      "slide_number": 5,
+      "role": "Sign 2",
+      "headline": "बिना इंटरव्यू ऑफर",
+      "body": "WhatsApp पर तुरंत ऑफर लेटर भेज देते हैं",
+      "visual_cue": "phone"
+    },
+    {
+      "slide_number": 6,
+      "role": "Action",
+      "headline": "एक रुपया भी न दें",
+      "body": "आधिकारिक करियर वेबसाइट से ही जांच करें",
+      "visual_cue": "check"
+    },
+    {
+      "slide_number": 7,
+      "role": "Official Help",
+      "headline": "मदद: 1930 डायल करें",
+      "body": "cybercrime.gov.in और चक्षु पर रिपोर्ट करें",
+      "visual_cue": "helpline"
+    }
+  ],
+  "poster_content": {
+    "headline": "फीस मांगने वाली नौकरी फर्जी है!",
+    "subheadline": "वर्क-फ्रॉम-होम ऑफर के नाम पर पैसे न भेजें",
+    "warning_signs": [
+      "रजिस्ट्रेशन या ट्रेनिंग फीस की मांग",
+      "बिना इंटरव्यू रोज़ हज़ारों की गारंटी",
+      "Telegram या अनजान WhatsApp से ऑफर"
+    ],
+    "action_text": "नौकरी के लिए कभी पैसे न दें",
+    "official_help_line": "1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in)"
+  },
+  "reel_scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 2.5,
+      "title": "Hook",
+      "caption": "घर बैठे मोटी कमाई? सावधान!",
+      "narration": "रुकिए! अगर कोई नौकरी देने से पहले फीस मांग रहा है, तो वह सौ प्रतिशत फ्रॉड है।",
+      "visual_cue": "alert"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5.0,
+      "title": "What",
+      "caption": "आसान काम और मोटी सैलरी का जाल",
+      "narration": "ठग पार्ट-टाइम काम का लालच देकर आपसे रजिस्ट्रेशन या टास्क के नाम पर पैसे लेते हैं।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5.5,
+      "title": "Signs",
+      "caption": "असली कंपनी कभी फीस नहीं लेती",
+      "narration": "बिना इंटरव्यू ऑफर लेटर और Telegram पर पेमेंट मांगना सबसे बड़ा खतरा है।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 5.0,
+      "title": "Action",
+      "caption": "कंपनी की असली वेबसाइट जांचें",
+      "narration": "कभी एडवांस पैसे न दें और कंपनी के आधिकारिक पोर्टल पर नौकरी की पुष्टि करें।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 5.0,
+      "title": "Help",
+      "caption": "1930 और cybercrime.gov.in",
+      "narration": "ठगी होने पर तुरंत 1930 पर कॉल करें और चक्षु या cybercrime.gov.in पर शिकायत करें।",
+      "visual_cue": "helpline"
+    }
+  ],
+  "created_at": "2026-12-04T06:54:38.167192+00:00"
+}

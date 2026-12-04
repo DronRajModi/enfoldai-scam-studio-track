@@ -1,0 +1,201 @@
+{
+  "campaign_id": "sample_sample_3_fake_kyc_otp_hi",
+  "scam_name": "फर्जी बैंक KYC अपडेट और OTP ठगी",
+  "scam_category": "Fake KYC update",
+  "classification": "Confirmed suspicious pattern",
+  "confidence": 91,
+  "urgency_level": "High",
+  "summary": "ठग बैंक अधिकारी बनकर SMS भेजते हैं कि KYC न करने पर खाता या कार्ड बंद हो जाएगा। वे नकली लिंक या कॉल के ज़रिए आपका OTP और पिन चुरा लेते हैं।",
+  "hook": "बैंक खाता बंद होने का मैसेज? लिंक और OTP हरगिज़ न दें!",
+  "psychological_tactic": "खाता ब्लॉक होने का डर दिखाकर लिंक पर क्लिक और OTP साझा करवाना",
+  "emotion_exploited": "डर और घबराहट",
+  "warning_signs": [
+    {
+      "sign": "खाता तुरंत बंद होने की चेतावनी",
+      "evidence": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pend",
+      "explanation": "बैंक कभी अनजान लिंक से 24 घंटे में KYC करने की धमकी नहीं देता।"
+    },
+    {
+      "sign": "संदिग्ध नकली बैंक लिंक या OTP मांग",
+      "evidence": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pend",
+      "explanation": "असली बैंक कभी SMS में लिंक या फोन पर OTP नहीं पूछता।"
+    },
+    {
+      "sign": "नकली बैंक पहचान का इस्तेमाल",
+      "evidence": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pend",
+      "explanation": "लिंक का पता बैंक की असली वेबसाइट से अलग होता है।"
+    }
+  ],
+  "target_audience": [
+    "Digital payment users"
+  ],
+  "potential_risks": [
+    "मिनटों में बैंक खाता खाली होना",
+    "नेटबैंकिंग और कार्ड का पूरा नियंत्रण खोना"
+  ],
+  "safe_actions": [
+    "SMS में आए किसी भी लिंक को न खोलें",
+    "OTP, CVV या PIN किसी को न बताएं",
+    "सीधे बैंक शाखा या आधिकारिक ऐप पर जाएं"
+  ],
+  "official_guidance": [
+    {
+      "source": "1930",
+      "label": "राष्ट्रीय साइबर क्राइम हेल्पलाइन",
+      "url_or_number": "1930",
+      "instruction": "पैसे कटने या वित्तीय धोखाधड़ी के शक पर तुरंत 1930 पर कॉल करें।"
+    },
+    {
+      "source": "cybercrime.gov.in",
+      "label": "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल",
+      "url_or_number": "https://cybercrime.gov.in/",
+      "instruction": "cybercrime.gov.in पर ऑनलाइन साइबर शिकायत दर्ज करें।"
+    },
+    {
+      "source": "Chakshu (Sanchar Saathi)",
+      "label": "चक्षु (संचार साथी)",
+      "url_or_number": "https://sancharsaathi.gov.in/",
+      "instruction": "संदिग्ध फ्रॉड कॉल, SMS या व्हाट्सएप मैसेज की रिपोर्ट चक्षु (sancharsaathi.gov.in) पर करें।"
+    }
+  ],
+  "family_forward_message": "⚠️ बैंक सुरक्षा अलर्ट: 'आपका KYC पूरा नहीं है, खाता बंद होगा' जैसे SMS से सावधान! बैंक कभी लिंक भेजकर OTP नहीं मांगता। ऐसे लिंक पर क्लिक न करें। गलती से पैसे कटें तो तुरंत 1930 पर कॉल करें और cybercrime.gov.in या चक्षु (sancharsaathi.gov.in) पर रिपोर्ट करें। — EnfoldAI",
+  "language": "hi",
+  "audience": "Digital payment users",
+  "input_type": "text",
+  "sanitized_text": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pending PAN KYC. Update KYC immediately at hxxps://sbi-kyc-portal-verify[.]in/update or share the 6-digit OTP with support [PHONE REDACTED] ([UPI ID REDACTED]-hxxp://verify-help[.]com).",
+  "sanitized_image_url": null,
+  "extracted_transcript": null,
+  "analysis_mode": "fallback_rule_engine",
+  "safety_notes": [
+    "Redacted 4 PII item(s) before generation.",
+    "Disabled 2 suspicious link(s).",
+    "Official help locked to 1930, cybercrime.gov.in, and Chakshu (sancharsaathi.gov.in).",
+    "AI note: GEMINI_API_KEY not set — used built-in evidence rule engine."
+  ],
+  "trust_shield": {
+    "pii_redacted_count": 4,
+    "pii_breakdown": {
+      "upi_ids": 1,
+      "aadhaar": 1,
+      "phones": 1,
+      "names": 1
+    },
+    "faces_blurred": 0,
+    "qr_codes_blurred": 0,
+    "ocr_pii_boxes_blurred": 0,
+    "links_disabled_count": 2,
+    "disabled_links": [
+      "hxxps://sbi-kyc-portal-verify[.]in/update",
+      "hxxp://verify-help[.]com"
+    ],
+    "official_guidance_verified": true,
+    "language_validation_status": "Valid Devanagari Unicode (409 chars)",
+    "image_safety_status": "not_applicable",
+    "safety_warnings": []
+  },
+  "carousel_slides": [
+    {
+      "slide_number": 1,
+      "role": "Hook",
+      "headline": "बैंक खाता बंद होगा?",
+      "body": "यह KYC मैसेज एक बड़ा फ्रॉड है!",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 2,
+      "role": "What",
+      "headline": "क्या करते हैं ठग",
+      "body": "बैंक बनकर नकली लिंक से OTP चुराते हैं",
+      "visual_cue": "bolt"
+    },
+    {
+      "slide_number": 3,
+      "role": "Why",
+      "headline": "क्यों फंसते हैं लोग",
+      "body": "खाता बंद होने के डर से घबरा जाते",
+      "visual_cue": "shield"
+    },
+    {
+      "slide_number": 4,
+      "role": "Sign 1",
+      "headline": "लिंक से KYC मांगना",
+      "body": "बैंक कभी SMS लिंक से KYC नहीं कराता",
+      "visual_cue": "lock"
+    },
+    {
+      "slide_number": 5,
+      "role": "Sign 2",
+      "headline": "OTP या पिन पूछना",
+      "body": "कोई बैंक कर्मचारी कभी OTP नहीं मांगता",
+      "visual_cue": "phone"
+    },
+    {
+      "slide_number": 6,
+      "role": "Action",
+      "headline": "सिर्फ बैंक ऐप खोलें",
+      "body": "सीधे बैंक शाखा या आधिकारिक ऐप इस्तेमाल करें",
+      "visual_cue": "check"
+    },
+    {
+      "slide_number": 7,
+      "role": "Official Help",
+      "headline": "तुरंत 1930 डायल करें",
+      "body": "cybercrime.gov.in और चक्षु पर शिकायत करें",
+      "visual_cue": "helpline"
+    }
+  ],
+  "poster_content": {
+    "headline": "फर्जी KYC लिंक? खाता खाली हो सकता है!",
+    "subheadline": "बैंक कभी SMS लिंक या फोन पर OTP नहीं मांगता",
+    "warning_signs": [
+      "24 घंटे में खाता बंद करने की धमकी",
+      "नकली बैंक वेबसाइट का लिंक",
+      "कॉल या फॉर्म में OTP/PIN की मांग"
+    ],
+    "action_text": "सिर्फ बैंक की शाखा या आधिकारिक ऐप से जांचें",
+    "official_help_line": "1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in)"
+  },
+  "reel_scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 2.5,
+      "title": "Hook",
+      "caption": "बैंक KYC बंद? लिंक न खोलें!",
+      "narration": "रुकिए! क्या आपके पास भी KYC न करने पर बैंक खाता बंद होने का SMS आया है?",
+      "visual_cue": "alert"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5.0,
+      "title": "What",
+      "caption": "नकली लिंक से OTP चुराने का जाल",
+      "narration": "ठग बैंक के नाम पर नकली लिंक भेजते हैं और आपका OTP या कार्ड पिन मांगते हैं।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5.5,
+      "title": "Signs",
+      "caption": "बैंक कभी फोन पर OTP नहीं मांगता",
+      "narration": "खाता बंद होने की धमकी और अनजान लिंक इस ठगी की सबसे बड़ी पहचान है।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 5.0,
+      "title": "Action",
+      "caption": "सिर्फ आधिकारिक बैंक ऐप खोलें",
+      "narration": "SMS लिंक डिलीट करें और सीधे अपने बैंक के आधिकारिक ऐप या ब्रांच में जाएं।",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 5.0,
+      "title": "Help",
+      "caption": "1930 | cybercrime.gov.in",
+      "narration": "अगर OTP चला जाए या पैसे कटें तो बिना देर किए 1930 पर कॉल करें और cybercrime.gov.in पर रिपोर्ट करें।",
+      "visual_cue": "helpline"
+    }
+  ],
+  "created_at": "2026-12-04T06:56:47.609222+00:00"
+}

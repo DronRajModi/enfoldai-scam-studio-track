@@ -1,0 +1,198 @@
+{
+  "campaign_id": "sample_sample_1_electricity_bill_en",
+  "scam_name": "Fake Electricity Bill Disconnection Scam",
+  "scam_category": "Electricity bill scams",
+  "classification": "Confirmed suspicious pattern",
+  "confidence": 91,
+  "urgency_level": "High",
+  "summary": "Scammers send urgent SMS or WhatsApp alerts pretending to be your electricity board. They scare you into calling a private phone number or clicking a fake payment link.",
+  "hook": "Power cut tonight at 9:30 PM? Stop — it's a scam!",
+  "psychological_tactic": "Threatening an immediate overnight power cut to force a panic call or payment.",
+  "emotion_exploited": "Fear & Panic",
+  "warning_signs": [
+    {
+      "sign": "Threat of same-night disconnection",
+      "evidence": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was no",
+      "explanation": "Official electricity boards never threaten sudden disconnection via an informal SMS."
+    },
+    {
+      "sign": "Private phone number or fake link",
+      "evidence": "Immediately call our electricity officer Mr",
+      "explanation": "Utilities ask you to check your official app or bill portal, not a random mobile number."
+    },
+    {
+      "sign": "Impersonates electricity department",
+      "evidence": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was no",
+      "explanation": "Uses authority branding without your verified consumer account details."
+    }
+  ],
+  "target_audience": [
+    "Senior citizens"
+  ],
+  "potential_risks": [
+    "Direct money loss via fake UPI/card links",
+    "Phone takeover if told to install remote support apps"
+  ],
+  "safe_actions": [
+    "Do not call the number in the SMS",
+    "Check your bill only on your official electricity app",
+    "Warn parents and elders at home"
+  ],
+  "official_guidance": [
+    {
+      "source": "1930",
+      "label": "National Cybercrime Helpline",
+      "url_or_number": "1930",
+      "instruction": "Call 1930 immediately if money was sent or financial fraud is suspected."
+    },
+    {
+      "source": "cybercrime.gov.in",
+      "label": "National Cyber Crime Reporting Portal",
+      "url_or_number": "https://cybercrime.gov.in/",
+      "instruction": "File a formal cybercrime report online at cybercrime.gov.in."
+    },
+    {
+      "source": "Chakshu (Sanchar Saathi)",
+      "label": "Chakshu (Sanchar Saathi)",
+      "url_or_number": "https://sancharsaathi.gov.in/",
+      "instruction": "Report suspected fraud calls, SMS, or WhatsApp messages on Chakshu (sancharsaathi.gov.in)."
+    }
+  ],
+  "family_forward_message": "⚠️ Family Alert: Beware of SMS claiming 'Your electricity will be disconnected tonight.' This is a scam! Never call the random number or tap the link. Always check your official electricity app. If money is lost, call 1930 immediately or report on cybercrime.gov.in and Chakshu (sancharsaathi.gov.in). — EnfoldAI",
+  "language": "en",
+  "audience": "Senior citizens",
+  "input_type": "text",
+  "sanitized_text": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was not updated. Immediately call our electricity officer Mr. [NAME REDACTED] on [PHONE REDACTED] or pay Rs. 12 via hxxp://bijli-quick-update[.]in/pay to avoid disconnection.",
+  "sanitized_image_url": null,
+  "extracted_transcript": null,
+  "analysis_mode": "fallback_rule_engine",
+  "safety_notes": [
+    "Redacted 2 PII item(s) before generation.",
+    "Disabled 1 suspicious link(s).",
+    "Official help locked to 1930, cybercrime.gov.in, and Chakshu (sancharsaathi.gov.in).",
+    "AI note: GEMINI_API_KEY not set — used built-in evidence rule engine."
+  ],
+  "trust_shield": {
+    "pii_redacted_count": 2,
+    "pii_breakdown": {
+      "phones": 1,
+      "names": 1
+    },
+    "faces_blurred": 0,
+    "qr_codes_blurred": 0,
+    "ocr_pii_boxes_blurred": 0,
+    "links_disabled_count": 1,
+    "disabled_links": [
+      "hxxp://bijli-quick-update[.]in/pay"
+    ],
+    "official_guidance_verified": true,
+    "language_validation_status": "Valid UTF-8 English text",
+    "image_safety_status": "not_applicable",
+    "safety_warnings": []
+  },
+  "carousel_slides": [
+    {
+      "slide_number": 1,
+      "role": "Hook",
+      "headline": "Power Cut Tonight?",
+      "body": "Stop! That urgent SMS is a scam",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 2,
+      "role": "What",
+      "headline": "How It Works",
+      "body": "Scammers pretend to be your electricity board",
+      "visual_cue": "bolt"
+    },
+    {
+      "slide_number": 3,
+      "role": "Why",
+      "headline": "Why People Fall",
+      "body": "Fear of losing power makes people rush",
+      "visual_cue": "shield"
+    },
+    {
+      "slide_number": 4,
+      "role": "Sign 1",
+      "headline": "Urgent Night Threat",
+      "body": "Real boards never disconnect on one SMS",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 5,
+      "role": "Sign 2",
+      "headline": "Private Phone Number",
+      "body": "Official bills never ask for random calls",
+      "visual_cue": "phone"
+    },
+    {
+      "slide_number": 6,
+      "role": "Action",
+      "headline": "Check Official App",
+      "body": "Verify bill only inside your official portal",
+      "visual_cue": "check"
+    },
+    {
+      "slide_number": 7,
+      "role": "Official Help",
+      "headline": "Dial 1930 Immediately",
+      "body": "Report at cybercrime.gov.in & Chakshu",
+      "visual_cue": "helpline"
+    }
+  ],
+  "poster_content": {
+    "headline": "POWER CUT TONIGHT SMS? IT'S A SCAM!",
+    "subheadline": "Never call private numbers or tap links in bill alerts",
+    "warning_signs": [
+      "Threatens sudden disconnection tonight",
+      "Gives a private mobile number or fake link",
+      "Lacks verified consumer account details"
+    ],
+    "action_text": "Check bills ONLY in your official electricity app",
+    "official_help_line": "1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in)"
+  },
+  "reel_scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 2.5,
+      "title": "Hook",
+      "caption": "Power cut tonight? Stop — it's fake!",
+      "narration": "Stop! Got an SMS saying your electricity will be cut tonight? Don't panic — it's a scam!",
+      "visual_cue": "alert"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5.0,
+      "title": "What",
+      "caption": "Fake electricity board scare tactic",
+      "narration": "Scammers pose as your power company to scare you into calling a private number.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5.5,
+      "title": "Signs",
+      "caption": "Same-night threat + random number = fraud",
+      "narration": "Real electricity boards never ask you to pay through a personal number or unknown link.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 5.0,
+      "title": "Action",
+      "caption": "Verify inside your official app",
+      "narration": "Delete the message and check your bill status directly on the official power app.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 5.0,
+      "title": "Help",
+      "caption": "Call 1930 | cybercrime.gov.in",
+      "narration": "Report scam texts on Chakshu or cybercrime.gov.in, and call 1930 immediately if money was sent.",
+      "visual_cue": "helpline"
+    }
+  ],
+  "created_at": "2026-12-04T06:51:35.808749+00:00"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "sample_1_electricity_bill",
+  "title": "Fake Electricity Bill Disconnection SMS",
+  "scam_category": "Electricity bill scams",
+  "description": "Synthetic SMS threatening overnight power cut unless victim calls a private mobile number or taps a fake link.",
+  "original_input_preview": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was not updated. Immediately call our electricity officer Mr. Ramesh Verma on +91 9876543210 or pay Rs. 12 via http://bijli-quick-update.in/pay to avoid disconnection.",
+  "sanitized_input_preview": "Dear Customer, your electricity power will be disconnected tonight at 9:30 PM from Electricity Board because your previous month bill was not updated. Immediately call our electricity officer Mr. [NAME REDACTED] on [PHONE REDACTED] or pay Rs. 12 via hxxp://bijli-quick-update[.]in/pay to avoid disconnection.",
+  "en_analysis_url": "/api/samples/sample_1_electricity_bill/files/en/analysis.json",
+  "hi_analysis_url": "/api/samples/sample_1_electricity_bill/files/hi/analysis.json",
+  "en_carousel_slides": [
+    "/api/samples/sample_1_electricity_bill/files/en/carousel/slide_01.png",
+    "/api/samples/sample_1_electricity_bill/files/en/carousel/slide_02.png",
+    "/api/samples/sample_1_electricity_bill/files/en/carousel/slide_03.png",
+    "/api/samples/sample_1_electricity_bill/files/en/carousel/slide_04.png",
+    "/api/samples/sample_1_electricity_bill/files/en/carousel/slide_05.png",
+    "/api/samples/sample_1_electricity_bill/files/en/carousel/slide_06.png",
+    "/api/samples/sample_1_electricity_bill/files/en/carousel/slide_07.png"
+  ],
+  "hi_carousel_slides": [
+    "/api/samples/sample_1_electricity_bill/files/hi/carousel/slide_01.png",
+    "/api/samples/sample_1_electricity_bill/files/hi/carousel/slide_02.png",
+    "/api/samples/sample_1_electricity_bill/files/hi/carousel/slide_03.png",
+    "/api/samples/sample_1_electricity_bill/files/hi/carousel/slide_04.png",
+    "/api/samples/sample_1_electricity_bill/files/hi/carousel/slide_05.png",
+    "/api/samples/sample_1_electricity_bill/files/hi/carousel/slide_06.png",
+    "/api/samples/sample_1_electricity_bill/files/hi/carousel/slide_07.png"
+  ],
+  "en_carousel_zip": "/api/samples/sample_1_electricity_bill/files/en/carousel/carousel_slides.zip",
+  "hi_carousel_zip": "/api/samples/sample_1_electricity_bill/files/hi/carousel/carousel_slides.zip",
+  "en_poster_phone": "/api/samples/sample_1_electricity_bill/files/en/poster/poster_phone.png",
+  "en_poster_a4": "/api/samples/sample_1_electricity_bill/files/en/poster/poster_a4_print.png",
+  "hi_poster_phone": "/api/samples/sample_1_electricity_bill/files/hi/poster/poster_phone.png",
+  "hi_poster_a4": "/api/samples/sample_1_electricity_bill/files/hi/poster/poster_a4_print.png",
+  "en_reel_mp4": "/api/samples/sample_1_electricity_bill/files/en/reel/awareness_reel.mp4",
+  "hi_reel_mp4": "/api/samples/sample_1_electricity_bill/files/hi/reel/awareness_reel.mp4"
+}

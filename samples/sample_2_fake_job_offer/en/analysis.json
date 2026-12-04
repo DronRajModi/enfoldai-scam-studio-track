@@ -1,0 +1,199 @@
+{
+  "campaign_id": "sample_sample_2_fake_job_offer_en",
+  "scam_name": "Fake Work-From-Home Job & Registration Fee Scam",
+  "scam_category": "Fake job offers",
+  "classification": "Confirmed suspicious pattern",
+  "confidence": 91,
+  "urgency_level": "High",
+  "summary": "Scammers lure job seekers on WhatsApp or Telegram with easy work-from-home tasks and high daily pay. Once hooked, they demand a registration, training, or deposit fee and vanish.",
+  "hook": "Earn ₹5,000 daily from home? Never pay for a job!",
+  "psychological_tactic": "Promising unrealistic daily income with zero interview, then demanding upfront fees.",
+  "emotion_exploited": "Hope & Greed",
+  "warning_signs": [
+    {
+      "sign": "Asks for registration or deposit fee",
+      "evidence": "Pay refundable registration fee Rs",
+      "explanation": "Genuine employers pay you for work — they never charge fees to give you a job."
+    },
+    {
+      "sign": "Artificial deadline to pay",
+      "evidence": "Seats closing in 30 minutes",
+      "explanation": "Pushes you to pay quickly before checking if the offer is real."
+    },
+    {
+      "sign": "Unofficial chat hiring",
+      "evidence": "Part-Time Work From Home Job with Amazon Logistics Partners",
+      "explanation": "Uses well-known brand names on WhatsApp or Telegram instead of official company emails."
+    }
+  ],
+  "target_audience": [
+    "Job seekers"
+  ],
+  "potential_risks": [
+    "Loss of registration and escalating 'task' deposits",
+    "Misuse of uploaded Aadhaar, PAN, or bank details"
+  ],
+  "safe_actions": [
+    "Never pay any fee to get a job",
+    "Verify openings on the company's official career page",
+    "Block and report the sender"
+  ],
+  "official_guidance": [
+    {
+      "source": "1930",
+      "label": "National Cybercrime Helpline",
+      "url_or_number": "1930",
+      "instruction": "Call 1930 immediately if money was sent or financial fraud is suspected."
+    },
+    {
+      "source": "cybercrime.gov.in",
+      "label": "National Cyber Crime Reporting Portal",
+      "url_or_number": "https://cybercrime.gov.in/",
+      "instruction": "File a formal cybercrime report online at cybercrime.gov.in."
+    },
+    {
+      "source": "Chakshu (Sanchar Saathi)",
+      "label": "Chakshu (Sanchar Saathi)",
+      "url_or_number": "https://sancharsaathi.gov.in/",
+      "instruction": "Report suspected fraud calls, SMS, or WhatsApp messages on Chakshu (sancharsaathi.gov.in)."
+    }
+  ],
+  "family_forward_message": "⚠️ Job Scam Alert: Watch out for WhatsApp or Telegram messages offering ₹3,000–₹8,000/day for simple tasks! Genuine companies NEVER ask for registration or security fees. Never pay money for a job. Report scams on Chakshu (sancharsaathi.gov.in), cybercrime.gov.in, or call 1930. — EnfoldAI",
+  "language": "en",
+  "audience": "Job seekers",
+  "input_type": "text",
+  "sanitized_text": "CONGRATULATIONS! Part-Time Work From Home Job with Amazon Logistics Partners. Earn Rs. 5,000 to Rs. 8,000 daily by rating products from your phone. No interview needed! Seats closing in 30 minutes. Pay refundable registration fee Rs. 999 to UPI [UPI ID REDACTED] and message HR [NAME REDACTED] at [PHONE REDACTED] or visit hxxp://wfh-amazon-career-desk[.]xyz/apply.",
+  "sanitized_image_url": null,
+  "extracted_transcript": null,
+  "analysis_mode": "fallback_rule_engine",
+  "safety_notes": [
+    "Redacted 3 PII item(s) before generation.",
+    "Disabled 1 suspicious link(s).",
+    "Official help locked to 1930, cybercrime.gov.in, and Chakshu (sancharsaathi.gov.in).",
+    "AI note: GEMINI_API_KEY not set — used built-in evidence rule engine."
+  ],
+  "trust_shield": {
+    "pii_redacted_count": 3,
+    "pii_breakdown": {
+      "upi_ids": 1,
+      "phones": 1,
+      "names": 1
+    },
+    "faces_blurred": 0,
+    "qr_codes_blurred": 0,
+    "ocr_pii_boxes_blurred": 0,
+    "links_disabled_count": 1,
+    "disabled_links": [
+      "hxxp://wfh-amazon-career-desk[.]xyz/apply"
+    ],
+    "official_guidance_verified": true,
+    "language_validation_status": "Valid UTF-8 English text",
+    "image_safety_status": "not_applicable",
+    "safety_warnings": []
+  },
+  "carousel_slides": [
+    {
+      "slide_number": 1,
+      "role": "Hook",
+      "headline": "Paid To Like Videos?",
+      "body": "If a job asks fees, it's fake!",
+      "visual_cue": "alert"
+    },
+    {
+      "slide_number": 2,
+      "role": "What",
+      "headline": "The Fee Trap",
+      "body": "Easy money promises hide upfront deposit demands",
+      "visual_cue": "bolt"
+    },
+    {
+      "slide_number": 3,
+      "role": "Why",
+      "headline": "Why People Fall",
+      "body": "High daily pay makes the offer tempting",
+      "visual_cue": "shield"
+    },
+    {
+      "slide_number": 4,
+      "role": "Sign 1",
+      "headline": "Upfront Fee Demand",
+      "body": "Real employers never charge joining fees",
+      "visual_cue": "lock"
+    },
+    {
+      "slide_number": 5,
+      "role": "Sign 2",
+      "headline": "Chat-Only Hiring",
+      "body": "No proper interview, only Telegram or WhatsApp",
+      "visual_cue": "phone"
+    },
+    {
+      "slide_number": 6,
+      "role": "Action",
+      "headline": "Never Pay To Work",
+      "body": "Verify jobs only on official company websites",
+      "visual_cue": "check"
+    },
+    {
+      "slide_number": 7,
+      "role": "Official Help",
+      "headline": "Dial 1930 For Help",
+      "body": "Report at cybercrime.gov.in & Chakshu",
+      "visual_cue": "helpline"
+    }
+  ],
+  "poster_content": {
+    "headline": "NEVER PAY A FEE TO GET A JOB!",
+    "subheadline": "Work-from-home offers asking deposits are scams",
+    "warning_signs": [
+      "Demands registration, training, or deposit fee",
+      "Promises unrealistic daily pay without interview",
+      "Contacts only via Telegram or random WhatsApp"
+    ],
+    "action_text": "Verify openings ONLY on official company portals",
+    "official_help_line": "1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in)"
+  },
+  "reel_scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 2.5,
+      "title": "Hook",
+      "caption": "Easy daily pay? Don't pay a rupee!",
+      "narration": "Wait! If a work-from-home offer asks you for a registration fee, walk away right now!",
+      "visual_cue": "alert"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5.0,
+      "title": "What",
+      "caption": "High pay bait, then fee trap",
+      "narration": "Scammers promise thousands per day for easy clicks, then ask for deposits to unlock payouts.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5.5,
+      "title": "Signs",
+      "caption": "Genuine jobs pay you — never charge",
+      "narration": "No real company hires only on Telegram without an interview and asks for money.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 5.0,
+      "title": "Action",
+      "caption": "Check official career pages only",
+      "narration": "Never transfer money for a job and verify offers on the company's real website.",
+      "visual_cue": "shield"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 5.0,
+      "title": "Help",
+      "caption": "Call 1930 | cybercrime.gov.in",
+      "narration": "If you paid money, call 1930 right away and report the number on cybercrime.gov.in or Chakshu.",
+      "visual_cue": "helpline"
+    }
+  ],
+  "created_at": "2026-12-04T06:53:36.994560+00:00"
+}

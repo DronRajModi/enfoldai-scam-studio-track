@@ -1,0 +1,36 @@
+{
+  "slug": "sample_2_fake_job_offer",
+  "title": "Fake Work-From-Home Job Offer Demanding Registration Fee",
+  "scam_category": "Fake job offers",
+  "description": "Synthetic WhatsApp/Telegram job scam promising ₹5,000/day and demanding a refundable UPI registration fee.",
+  "original_input_preview": "CONGRATULATIONS! Part-Time Work From Home Job with Amazon Logistics Partners. Earn Rs. 5,000 to Rs. 8,000 daily by rating products from your phone. No interview needed! Seats closing in 30 minutes. Pay refundable registration fee Rs. 999 to UPI hr.onboarding@okaxis and message HR Priya Nair at +91 9123456789 or visit http://wfh-amazon-career-desk.xyz/apply.",
+  "sanitized_input_preview": "CONGRATULATIONS! Part-Time Work From Home Job with Amazon Logistics Partners. Earn Rs. 5,000 to Rs. 8,000 daily by rating products from your phone. No interview needed! Seats closing in 30 minutes. Pay refundable registration fee Rs. 999 to UPI [UPI ID REDACTED] and message HR [NAME REDACTED] at [PHONE REDACTED] or visit hxxp://wfh-amazon-career-desk[.]xyz/apply.",
+  "en_analysis_url": "/api/samples/sample_2_fake_job_offer/files/en/analysis.json",
+  "hi_analysis_url": "/api/samples/sample_2_fake_job_offer/files/hi/analysis.json",
+  "en_carousel_slides": [
+    "/api/samples/sample_2_fake_job_offer/files/en/carousel/slide_01.png",
+    "/api/samples/sample_2_fake_job_offer/files/en/carousel/slide_02.png",
+    "/api/samples/sample_2_fake_job_offer/files/en/carousel/slide_03.png",
+    "/api/samples/sample_2_fake_job_offer/files/en/carousel/slide_04.png",
+    "/api/samples/sample_2_fake_job_offer/files/en/carousel/slide_05.png",
+    "/api/samples/sample_2_fake_job_offer/files/en/carousel/slide_06.png",
+    "/api/samples/sample_2_fake_job_offer/files/en/carousel/slide_07.png"
+  ],
+  "hi_carousel_slides": [
+    "/api/samples/sample_2_fake_job_offer/files/hi/carousel/slide_01.png",
+    "/api/samples/sample_2_fake_job_offer/files/hi/carousel/slide_02.png",
+    "/api/samples/sample_2_fake_job_offer/files/hi/carousel/slide_03.png",
+    "/api/samples/sample_2_fake_job_offer/files/hi/carousel/slide_04.png",
+    "/api/samples/sample_2_fake_job_offer/files/hi/carousel/slide_05.png",
+    "/api/samples/sample_2_fake_job_offer/files/hi/carousel/slide_06.png",
+    "/api/samples/sample_2_fake_job_offer/files/hi/carousel/slide_07.png"
+  ],
+  "en_carousel_zip": "/api/samples/sample_2_fake_job_offer/files/en/carousel/carousel_slides.zip",
+  "hi_carousel_zip": "/api/samples/sample_2_fake_job_offer/files/hi/carousel/carousel_slides.zip",
+  "en_poster_phone": "/api/samples/sample_2_fake_job_offer/files/en/poster/poster_phone.png",
+  "en_poster_a4": "/api/samples/sample_2_fake_job_offer/files/en/poster/poster_a4_print.png",
+  "hi_poster_phone": "/api/samples/sample_2_fake_job_offer/files/hi/poster/poster_phone.png",
+  "hi_poster_a4": "/api/samples/sample_2_fake_job_offer/files/hi/poster/poster_a4_print.png",
+  "en_reel_mp4": "/api/samples/sample_2_fake_job_offer/files/en/reel/awareness_reel.mp4",
+  "hi_reel_mp4": "/api/samples/sample_2_fake_job_offer/files/hi/reel/awareness_reel.mp4"
+}

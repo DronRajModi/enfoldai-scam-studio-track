@@ -1,0 +1,36 @@
+{
+  "slug": "sample_3_fake_kyc_otp",
+  "title": "Fake Bank KYC Update & OTP Scam",
+  "scam_category": "Fake KYC update",
+  "description": "Synthetic bank alert claiming account freeze within 24 hours unless PAN KYC & OTP are submitted on a fake domain.",
+  "original_input_preview": "URGENT SBI ALERT: Dear Amit Kulkarni, your savings A/C 304512349876 and debit card will be blocked today within 24 hours due to pending PAN KYC. Update KYC immediately at https://sbi-kyc-portal-verify.in/update or share the 6-digit OTP with support +91 9988776655 (support@sbi-verify-help.com).",
+  "sanitized_input_preview": "URGENT SBI ALERT: Dear [NAME REDACTED], your savings A/C [AADHAAR REDACTED] and debit card will be blocked today within 24 hours due to pending PAN KYC. Update KYC immediately at hxxps://sbi-kyc-portal-verify[.]in/update or share the 6-digit OTP with support [PHONE REDACTED] ([UPI ID REDACTED]-hxxp://verify-help[.]com).",
+  "en_analysis_url": "/api/samples/sample_3_fake_kyc_otp/files/en/analysis.json",
+  "hi_analysis_url": "/api/samples/sample_3_fake_kyc_otp/files/hi/analysis.json",
+  "en_carousel_slides": [
+    "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/slide_01.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/slide_02.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/slide_03.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/slide_04.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/slide_05.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/slide_06.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/slide_07.png"
+  ],
+  "hi_carousel_slides": [
+    "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/slide_01.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/slide_02.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/slide_03.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/slide_04.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/slide_05.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/slide_06.png",
+    "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/slide_07.png"
+  ],
+  "en_carousel_zip": "/api/samples/sample_3_fake_kyc_otp/files/en/carousel/carousel_slides.zip",
+  "hi_carousel_zip": "/api/samples/sample_3_fake_kyc_otp/files/hi/carousel/carousel_slides.zip",
+  "en_poster_phone": "/api/samples/sample_3_fake_kyc_otp/files/en/poster/poster_phone.png",
+  "en_poster_a4": "/api/samples/sample_3_fake_kyc_otp/files/en/poster/poster_a4_print.png",
+  "hi_poster_phone": "/api/samples/sample_3_fake_kyc_otp/files/hi/poster/poster_phone.png",
+  "hi_poster_a4": "/api/samples/sample_3_fake_kyc_otp/files/hi/poster/poster_a4_print.png",
+  "en_reel_mp4": "/api/samples/sample_3_fake_kyc_otp/files/en/reel/awareness_reel.mp4",
+  "hi_reel_mp4": "/api/samples/sample_3_fake_kyc_otp/files/hi/reel/awareness_reel.mp4"
+}
