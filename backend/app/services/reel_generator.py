@@ -13,7 +13,7 @@ from app.config import BRAND_NAME
 from app.schemas.analysis import ReelSceneContent, ScamAnalysisResponse
 from app.schemas.campaign import ReelArtifact
 from app.services.carousel_generator import SVG_ICONS
-from app.services.render_service import render_html_to_png
+from app.services.render_service import render_session
 from app.services.tts_service import synthesize_speech_clip
 from app.utils.file_utils import get_campaign_dir
 
@@ -247,13 +247,16 @@ def generate_reel(analysis: ScamAnalysisResponse) -> ReelArtifact:
     total_scenes = len(scenes)
 
     try:
+        with render_session() as render_png:
+            for idx, scene in enumerate(scenes):
+                scene_png = reel_dir / f"scene_{idx + 1:02d}.png"
+                html_doc = _build_reel_scene_html(scene, total_scenes, analysis)
+                render_png(html_doc, scene_png, 1080, 1920, True)
+
         for idx, scene in enumerate(scenes):
             scene_png = reel_dir / f"scene_{idx + 1:02d}.png"
             scene_audio = reel_dir / f"scene_{idx + 1:02d}.mp3"
             scene_seg = reel_dir / f"seg_{idx + 1:02d}.mp4"
-
-            html_doc = _build_reel_scene_html(scene, total_scenes, analysis)
-            render_html_to_png(html_doc, scene_png, 1080, 1920)
 
             tts_ok, tts_err = synthesize_speech_clip(scene.narration, analysis.language, scene_audio)
             if not tts_ok:

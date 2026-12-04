@@ -8,7 +8,7 @@ from pathlib import Path
 from app.config import BRAND_NAME, SUPPORTED_LANGUAGES
 from app.schemas.analysis import CarouselSlideContent, ScamAnalysisResponse
 from app.schemas.campaign import CarouselArtifact
-from app.services.render_service import render_html_to_png
+from app.services.render_service import render_session
 from app.utils.file_utils import create_zip_from_files, get_campaign_dir
 
 
@@ -276,25 +276,26 @@ def generate_carousel(analysis: ScamAnalysisResponse) -> CarouselArtifact:
     alt_texts: list[str] = []
 
     try:
-        for idx, slide in enumerate(slides):
-            is_last = idx == total - 1
-            html_doc = _build_slide_html(slide, total, analysis, is_last)
-            out_png = carousel_dir / f"slide_{idx + 1:02d}.png"
-            render_html_to_png(html_doc, out_png, 1080, 1350)
-            rendered_files.append(out_png)
-            alt = f"Slide {idx + 1} of {total} ({slide.role}): {slide.headline}. {slide.body} — {BRAND_NAME}"
-            alt_texts.append(alt)
-            slide_records.append(
-                {
-                    "slide_number": idx + 1,
-                    "role": slide.role,
-                    "headline": slide.headline,
-                    "body": slide.body,
-                    "image_url": f"/api/campaigns/{analysis.campaign_id}/files/carousel/slide_{idx + 1:02d}.png",
-                    "alt_text": alt,
-                    "size_bytes": out_png.stat().st_size,
-                }
-            )
+        with render_session() as render_png:
+            for idx, slide in enumerate(slides):
+                is_last = idx == total - 1
+                html_doc = _build_slide_html(slide, total, analysis, is_last)
+                out_png = carousel_dir / f"slide_{idx + 1:02d}.png"
+                render_png(html_doc, out_png, 1080, 1350, True)
+                rendered_files.append(out_png)
+                alt = f"Slide {idx + 1} of {total} ({slide.role}): {slide.headline}. {slide.body} — {BRAND_NAME}"
+                alt_texts.append(alt)
+                slide_records.append(
+                    {
+                        "slide_number": idx + 1,
+                        "role": slide.role,
+                        "headline": slide.headline,
+                        "body": slide.body,
+                        "image_url": f"/api/campaigns/{analysis.campaign_id}/files/carousel/slide_{idx + 1:02d}.png",
+                        "alt_text": alt,
+                        "size_bytes": out_png.stat().st_size,
+                    }
+                )
 
         zip_path = carousel_dir / "carousel_slides.zip"
         create_zip_from_files(rendered_files, zip_path)

@@ -8,7 +8,7 @@ from pathlib import Path
 from app.config import BRAND_NAME
 from app.schemas.analysis import ScamAnalysisResponse
 from app.schemas.campaign import PosterArtifact
-from app.services.render_service import convert_png_to_bw_preview, render_html_to_png
+from app.services.render_service import convert_png_to_bw_preview, render_session
 from app.utils.file_utils import get_campaign_dir
 
 
@@ -281,8 +281,9 @@ def generate_poster(analysis: ScamAnalysisResponse) -> PosterArtifact:
         a4_path = poster_dir / "poster_a4_print.png"
         bw_path = poster_dir / "poster_bw_preview.png"
 
-        render_html_to_png(_build_poster_html(analysis, 1080, 1920), phone_path, 1080, 1920)
-        render_html_to_png(_build_poster_html(analysis, 1240, 1754), a4_path, 1240, 1754)
+        with render_session() as render_png:
+            render_png(_build_poster_html(analysis, 1080, 1920), phone_path, 1080, 1920, True)
+            render_png(_build_poster_html(analysis, 1240, 1754), a4_path, 1240, 1754, True)
         convert_png_to_bw_preview(a4_path, bw_path)
 
         poster = analysis.poster_content

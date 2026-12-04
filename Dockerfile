@@ -2,11 +2,14 @@ FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    CHROME_PATH=/usr/bin/chromium
+    CHROME_PATH=/usr/bin/chromium \
+    PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 \
+    DBUS_SESSION_BUS_ADDRESS=/dev/null
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     chromium \
     ffmpeg \
+    fontconfig \
     fonts-noto-core \
     fonts-noto-extra \
     libgl1 \
@@ -14,6 +17,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libsm6 \
     libxext6 \
     libxrender1 \
+    && fc-cache -fv \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
