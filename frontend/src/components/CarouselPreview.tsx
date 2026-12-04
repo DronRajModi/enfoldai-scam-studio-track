@@ -2,7 +2,7 @@ import { ChevronLeft, ChevronRight, Download, FolderArchive } from "lucide-react
 import { useState } from "react";
 import { assetUrl } from "../services/api";
 import type { CarouselArtifact } from "../types/scam";
-import { WhatsAppShareButton } from "./WhatsAppShareButton";
+import { SocialShareMenu } from "./SocialShareMenu";
 
 interface CarouselPreviewProps {
   carousel: CarouselArtifact;
@@ -34,13 +34,13 @@ export function CarouselPreview({ carousel, shareText = "" }: CarouselPreviewPro
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <WhatsAppShareButton
+          <SocialShareMenu
             fileUrl={current.image_url}
             fileName={`scam_studio_slide_${current.slide_number}.png`}
             mimeType="image/png"
             title={`Slide ${current.slide_number}: ${current.headline}`}
             shareText={shareText}
-            label={`Share Slide ${current.slide_number} on WhatsApp`}
+            whatsappLabel={`Share Slide ${current.slide_number}`}
           />
           <a
             href={assetUrl(current.image_url)}

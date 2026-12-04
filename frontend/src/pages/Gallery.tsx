@@ -1,6 +1,6 @@
 import { Download, FolderArchive, Globe, Loader2 } from "lucide-react";
 import { useEffect, useState } from "react";
-import { WhatsAppShareButton } from "../components/WhatsAppShareButton";
+import { SocialShareMenu } from "../components/SocialShareMenu";
 import { assetUrl, fetchSamples } from "../services/api";
 import type { SampleManifest } from "../types/scam";
 
@@ -99,13 +99,13 @@ export function Gallery() {
                     </span>
                     <div className="flex flex-wrap items-center gap-2">
                       {slides[0] && (
-                        <WhatsAppShareButton
+                        <SocialShareMenu
                           fileUrl={slides[0]}
                           fileName={`${s.slug}_${lang}_slide_01.png`}
                           mimeType="image/png"
                           title={s.title}
                           shareText={`⚠️ ${s.title} — Stay safe! Report cyber scams: 1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in) — EnfoldAI`}
-                          label="Share Slide 1 on WhatsApp"
+                          whatsappLabel="Share Slide 1"
                         />
                       )}
                       {zipUrl && (
@@ -138,13 +138,13 @@ export function Gallery() {
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                       <span className="font-bold text-white">Printable &amp; Phone Poster</span>
                       <div className="flex items-center gap-2">
-                        <WhatsAppShareButton
+                        <SocialShareMenu
                           fileUrl={posterPhone}
                           fileName={`${s.slug}_${lang}_poster.png`}
                           mimeType="image/png"
                           title={s.title}
                           shareText={`⚠️ ${s.title} — Stay safe! Report cyber scams: 1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in) — EnfoldAI`}
-                          label="Share Poster"
+                          whatsappLabel="Share Poster"
                         />
                         <a
                           href={assetUrl(posterA4)}
@@ -167,13 +167,13 @@ export function Gallery() {
                       <span className="font-bold text-white">9:16 Narrated Reel (MP4)</span>
                       {reelMp4 && (
                         <div className="flex items-center gap-2">
-                          <WhatsAppShareButton
+                          <SocialShareMenu
                             fileUrl={reelMp4}
                             fileName={`${s.slug}_${lang}_reel.mp4`}
                             mimeType="video/mp4"
                             title={s.title}
                             shareText={`⚠️ ${s.title} — Watch & share! Report cyber scams: 1930 | cybercrime.gov.in | Chakshu (sancharsaathi.gov.in) — EnfoldAI`}
-                            label="Share Reel"
+                            whatsappLabel="Share Reel"
                           />
                           <a
                             href={assetUrl(reelMp4)}

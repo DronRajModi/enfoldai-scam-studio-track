@@ -19,9 +19,11 @@ export function ScamDNA({ analysis }: ScamDNAProps) {
     }
   };
 
-  const whatsappHref = `https://wa.me/?text=${encodeURIComponent(
-    analysis.family_forward_message
-  )}`;
+  const encodedMsg = encodeURIComponent(analysis.family_forward_message);
+  const whatsappHref = `https://wa.me/?text=${encodedMsg}`;
+  const telegramHref = `https://t.me/share/url?url=${encodeURIComponent("https://cybercrime.gov.in/")}&text=${encodedMsg}`;
+  const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent("https://cybercrime.gov.in/")}&quote=${encodedMsg}`;
+  const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(analysis.family_forward_message.slice(0, 260))}`;
 
   const classColor =
     analysis.classification === "Confirmed suspicious pattern"
@@ -146,11 +148,11 @@ export function ScamDNA({ analysis }: ScamDNAProps) {
                 FAMILY FORWARD MODE (WHATSAPP READY)
               </h3>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
               <button
                 type="button"
                 onClick={handleCopyForward}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:bg-slate-800"
+                className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-xs font-semibold text-slate-200 hover:bg-slate-800"
               >
                 {copied ? <Check className="h-3.5 w-3.5 text-emerald-400" /> : <Copy className="h-3.5 w-3.5" />}
                 <span>{copied ? "Copied!" : "Copy"}</span>
@@ -159,9 +161,33 @@ export function ScamDNA({ analysis }: ScamDNAProps) {
                 href={whatsappHref}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-emerald-500"
+                className="inline-flex items-center gap-1 rounded-lg bg-emerald-600 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-emerald-500"
               >
-                Share on WhatsApp
+                WhatsApp
+              </a>
+              <a
+                href={telegramHref}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 rounded-lg bg-sky-600 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-sky-500"
+              >
+                Telegram
+              </a>
+              <a
+                href={facebookHref}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 rounded-lg bg-blue-600 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-blue-500"
+              >
+                Facebook
+              </a>
+              <a
+                href={xHref}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-slate-700"
+              >
+                X
               </a>
             </div>
           </div>
